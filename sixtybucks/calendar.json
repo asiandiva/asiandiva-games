@@ -1,228 +1,4 @@
 {
- "2026-10-01": [
-  {
-   "id": 1547000,
-   "name": "Grand Theft Auto: San Andreas – The Definitive Edition",
-   "price": 59.99
-  },
-  {
-   "id": 1592190,
-   "name": "BONELAB",
-   "price": 39.99
-  },
-  {
-   "id": 1757300,
-   "name": "Jump Space",
-   "price": 19.99
-  },
-  {
-   "id": 1774580,
-   "name": "STAR WARS Jedi: Survivor",
-   "price": 69.99
-  },
-  {
-   "id": 1984270,
-   "name": "Digimon Story Time Stranger",
-   "price": 69.99
-  },
-  {
-   "id": 2290180,
-   "name": "Riders Republic",
-   "price": 39.99
-  }
- ],
- "2026-10-02": [
-  {
-   "id": 2444750,
-   "name": "Shape of Dreams",
-   "price": 24.99
-  },
-  {
-   "id": 2638890,
-   "name": "Onimusha: Way of the Sword",
-   "price": 69.99
-  },
-  {
-   "id": 2698940,
-   "name": "The Crew Motorfest",
-   "price": 69.99
-  },
-  {
-   "id": 3035570,
-   "name": "Assassin's Creed Mirage",
-   "price": 49.99
-  },
-  {
-   "id": 3159330,
-   "name": "Assassin’s Creed Shadows",
-   "price": 69.99
-  },
-  {
-   "id": 3274580,
-   "name": "Anno 117: Pax Romana",
-   "price": 59.99
-  }
- ],
- "2026-10-03": [
-  {
-   "id": 3722330,
-   "name": "Shift At Midnight",
-   "price": 9.99
-  },
-  {
-   "id": 4421010,
-   "name": "Bills Must Be Paid",
-   "price": 6.99
-  },
-  {
-   "id": 4000,
-   "name": "Garry's Mod",
-   "price": 9.99
-  },
-  {
-   "id": 105600,
-   "name": "Terraria",
-   "price": 9.99
-  },
-  {
-   "id": 108600,
-   "name": "Project Zomboid",
-   "price": 24.99
-  },
-  {
-   "id": 202970,
-   "name": "Call of Duty: Black Ops II",
-   "price": 39.99
-  }
- ],
- "2026-10-04": [
-  {
-   "id": 335300,
-   "name": "DARK SOULS II: Scholar of the First Sin",
-   "price": 39.99
-  },
-  {
-   "id": 2186990,
-   "name": "Fatekeeper",
-   "price": 9.99
-  },
-  {
-   "id": 219990,
-   "name": "Grim Dawn",
-   "price": 24.99
-  },
-  {
-   "id": 220200,
-   "name": "Kerbal Space Program",
-   "price": 39.99
-  },
-  {
-   "id": 250900,
-   "name": "The Binding of Isaac: Rebirth",
-   "price": 14.99
-  },
-  {
-   "id": 251570,
-   "name": "7 Days to Die",
-   "price": 44.99
-  }
- ],
- "2026-10-05": [
-  {
-   "id": 261550,
-   "name": "Mount & Blade II: Bannerlord",
-   "price": 49.99
-  },
-  {
-   "id": 270880,
-   "name": "American Truck Simulator",
-   "price": 19.99
-  },
-  {
-   "id": 281990,
-   "name": "Stellaris",
-   "price": 49.99
-  },
-  {
-   "id": 284160,
-   "name": "BeamNG.drive",
-   "price": 24.99
-  },
-  {
-   "id": 286160,
-   "name": "Tabletop Simulator",
-   "price": 19.99
-  },
-  {
-   "id": 294100,
-   "name": "RimWorld",
-   "price": 34.99
-  }
- ],
- "2026-10-06": [
-  {
-   "id": 304390,
-   "name": "FOR HONOR",
-   "price": 29.99
-  },
-  {
-   "id": 311210,
-   "name": "Call of Duty: Black Ops III",
-   "price": 59.99
-  },
-  {
-   "id": 333640,
-   "name": "Caves of Qud",
-   "price": 29.99
-  },
-  {
-   "id": 371970,
-   "name": "Barony",
-   "price": 19.99
-  },
-  {
-   "id": 377160,
-   "name": "Fallout 4",
-   "price": 19.99
-  },
-  {
-   "id": 381210,
-   "name": "Dead by Daylight",
-   "price": 19.99
-  }
- ],
- "2026-10-07": [
-  {
-   "id": 387990,
-   "name": "Scrap Mechanic",
-   "price": 28.99
-  },
-  {
-   "id": 392160,
-   "name": "X4: Foundations",
-   "price": 49.99
-  },
-  {
-   "id": 394360,
-   "name": "Hearts of Iron IV",
-   "price": 49.99
-  },
-  {
-   "id": 413150,
-   "name": "Stardew Valley",
-   "price": 14.99
-  },
-  {
-   "id": 427520,
-   "name": "Factorio",
-   "price": 35
-  },
-  {
-   "id": 435150,
-   "name": "Divinity: Original Sin 2 - Definitive Edition",
-   "price": 44.99
-  }
- ],
  "2026-10-08": [
   {
    "id": 518790,
@@ -1885,6 +1661,230 @@
    "id": 1671210,
    "name": "DELTARUNE",
    "price": 24.99
+  }
+ ],
+ "2026-11-29": [
+  {
+   "id": 47890,
+   "name": "The Sims 3",
+   "price": 19.99
+  },
+  {
+   "id": 394510,
+   "name": "HELLDIVERS Dive Harder Edition",
+   "price": 19.99
+  },
+  {
+   "id": 641990,
+   "name": "The Escapists 2",
+   "price": 19.99
+  },
+  {
+   "id": 850190,
+   "name": "Goat Simulator 3",
+   "price": 29.99
+  },
+  {
+   "id": 1040200,
+   "name": "Crime Scene Cleaner",
+   "price": 29.99
+  },
+  {
+   "id": 1172380,
+   "name": "STAR WARS Jedi: Fallen Order",
+   "price": 39.99
+  }
+ ],
+ "2026-11-30": [
+  {
+   "id": 1237950,
+   "name": "STAR WARS Battlefront II",
+   "price": 39.99
+  },
+  {
+   "id": 1238840,
+   "name": "Battlefield 1",
+   "price": 39.99
+  },
+  {
+   "id": 1796470,
+   "name": "Haste",
+   "price": 19.99
+  },
+  {
+   "id": 2185060,
+   "name": "Two Point Museum",
+   "price": 29.99
+  },
+  {
+   "id": 2321470,
+   "name": "Deep Rock Galactic: Survivor",
+   "price": 12.99
+  },
+  {
+   "id": 5335510,
+   "name": "Moon Sweepers",
+   "price": 8.99
+  }
+ ],
+ "2026-12-01": [
+  {
+   "id": 4000,
+   "name": "Garry's Mod",
+   "price": 9.99
+  },
+  {
+   "id": 105600,
+   "name": "Terraria",
+   "price": 9.99
+  },
+  {
+   "id": 108600,
+   "name": "Project Zomboid",
+   "price": 24.99
+  },
+  {
+   "id": 202970,
+   "name": "Call of Duty: Black Ops II",
+   "price": 39.99
+  },
+  {
+   "id": 219990,
+   "name": "Grim Dawn",
+   "price": 24.99
+  },
+  {
+   "id": 220200,
+   "name": "Kerbal Space Program",
+   "price": 39.99
+  }
+ ],
+ "2026-12-02": [
+  {
+   "id": 250900,
+   "name": "The Binding of Isaac: Rebirth",
+   "price": 14.99
+  },
+  {
+   "id": 251570,
+   "name": "7 Days to Die",
+   "price": 44.99
+  },
+  {
+   "id": 261550,
+   "name": "Mount & Blade II: Bannerlord",
+   "price": 49.99
+  },
+  {
+   "id": 270880,
+   "name": "American Truck Simulator",
+   "price": 19.99
+  },
+  {
+   "id": 281990,
+   "name": "Stellaris",
+   "price": 49.99
+  },
+  {
+   "id": 284160,
+   "name": "BeamNG.drive",
+   "price": 24.99
+  }
+ ],
+ "2026-12-03": [
+  {
+   "id": 286160,
+   "name": "Tabletop Simulator",
+   "price": 19.99
+  },
+  {
+   "id": 294100,
+   "name": "RimWorld",
+   "price": 34.99
+  },
+  {
+   "id": 304390,
+   "name": "FOR HONOR",
+   "price": 29.99
+  },
+  {
+   "id": 311210,
+   "name": "Call of Duty: Black Ops III",
+   "price": 59.99
+  },
+  {
+   "id": 333640,
+   "name": "Caves of Qud",
+   "price": 29.99
+  },
+  {
+   "id": 335300,
+   "name": "DARK SOULS II: Scholar of the First Sin",
+   "price": 39.99
+  }
+ ],
+ "2026-12-04": [
+  {
+   "id": 371970,
+   "name": "Barony",
+   "price": 19.99
+  },
+  {
+   "id": 377160,
+   "name": "Fallout 4",
+   "price": 19.99
+  },
+  {
+   "id": 381210,
+   "name": "Dead by Daylight",
+   "price": 19.99
+  },
+  {
+   "id": 387990,
+   "name": "Scrap Mechanic",
+   "price": 28.99
+  },
+  {
+   "id": 392160,
+   "name": "X4: Foundations",
+   "price": 49.99
+  },
+  {
+   "id": 394360,
+   "name": "Hearts of Iron IV",
+   "price": 49.99
+  }
+ ],
+ "2026-12-05": [
+  {
+   "id": 413150,
+   "name": "Stardew Valley",
+   "price": 14.99
+  },
+  {
+   "id": 427520,
+   "name": "Factorio",
+   "price": 35
+  },
+  {
+   "id": 435150,
+   "name": "Divinity: Original Sin 2 - Definitive Edition",
+   "price": 44.99
+  },
+  {
+   "id": 1547000,
+   "name": "Grand Theft Auto: San Andreas – The Definitive Edition",
+   "price": 59.99
+  },
+  {
+   "id": 1592190,
+   "name": "BONELAB",
+   "price": 39.99
+  },
+  {
+   "id": 1672970,
+   "name": "Minecraft Dungeons",
+   "price": 19.99
   }
  ]
 }

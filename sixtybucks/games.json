@@ -98,6 +98,13 @@
   "checked": "2026-11-08"
  },
  {
+  "id": 47890,
+  "name": "The Sims 3",
+  "price": 19.99,
+  "reviews": 31196,
+  "checked": "2026-11-22"
+ },
+ {
   "id": 49520,
   "name": "Borderlands 2",
   "price": 19.99,
@@ -402,8 +409,8 @@
   "id": 285900,
   "name": "Gang Beasts",
   "price": 19.99,
-  "reviews": 55128,
-  "checked": "2026-10-11"
+  "reviews": 55563,
+  "checked": "2026-11-22"
  },
  {
   "id": 286160,
@@ -528,8 +535,8 @@
   "id": 322170,
   "name": "Geometry Dash",
   "price": 4.99,
-  "reviews": 602774,
-  "checked": "2026-10-11"
+  "reviews": 617197,
+  "checked": "2026-11-22"
  },
  {
   "id": 322330,
@@ -598,8 +605,8 @@
   "id": 367520,
   "name": "Hollow Knight",
   "price": 14.99,
-  "reviews": 505824,
-  "checked": "2026-10-11"
+  "reviews": 509981,
+  "checked": "2026-11-22"
  },
  {
   "id": 368260,
@@ -707,6 +714,13 @@
   "checked": "2026-10-18"
  },
  {
+  "id": 394510,
+  "name": "HELLDIVERS Dive Harder Edition",
+  "price": 19.99,
+  "reviews": 25788,
+  "checked": "2026-11-22"
+ },
+ {
   "id": 400750,
   "name": "Call to Arms - Gates of Hell: Ostfront",
   "price": 34.99,
@@ -773,8 +787,8 @@
   "id": 457140,
   "name": "Oxygen Not Included",
   "price": 24.99,
-  "reviews": 135818,
-  "checked": "2026-10-11"
+  "reviews": 136588,
+  "checked": "2026-11-22"
  },
  {
   "id": 460920,
@@ -822,8 +836,8 @@
   "id": 508440,
   "name": "Totally Accurate Battle Simulator",
   "price": 19.99,
-  "reviews": 144648,
-  "checked": "2026-10-11"
+  "reviews": 145644,
+  "checked": "2026-11-22"
  },
  {
   "id": 518790,
@@ -864,8 +878,8 @@
   "id": 535930,
   "name": "Two Point Hospital",
   "price": 29.99,
-  "reviews": 26692,
-  "checked": "2026-10-11"
+  "reviews": 26772,
+  "checked": "2026-11-22"
  },
  {
   "id": 546560,
@@ -1022,6 +1036,13 @@
   "checked": "2026-11-01"
  },
  {
+  "id": 641990,
+  "name": "The Escapists 2",
+  "price": 19.99,
+  "reviews": 26588,
+  "checked": "2026-11-22"
+ },
+ {
   "id": 648800,
   "name": "Raft",
   "price": 19.99,
@@ -1032,8 +1053,8 @@
   "id": 655500,
   "name": "MX Bikes",
   "price": 34.99,
-  "reviews": 36055,
-  "checked": "2026-10-11"
+  "reviews": 36670,
+  "checked": "2026-11-22"
  },
  {
   "id": 673880,
@@ -1183,6 +1204,13 @@
   "checked": "2026-11-15"
  },
  {
+  "id": 850190,
+  "name": "Goat Simulator 3",
+  "price": 29.99,
+  "reviews": 14249,
+  "checked": "2026-11-22"
+ },
+ {
   "id": 870780,
   "name": "CONTROL Ultimate Edition",
   "price": 39.99,
@@ -1270,8 +1298,8 @@
   "id": 933110,
   "name": "Age of Empires III: Definitive Edition",
   "price": 34.99,
-  "reviews": 37177,
-  "checked": "2026-10-04"
+  "reviews": 37380,
+  "checked": "2026-11-22"
  },
  {
   "id": 934700,
@@ -1319,8 +1347,8 @@
   "id": 962130,
   "name": "Grounded",
   "price": 39.99,
-  "reviews": 75933,
-  "checked": "2026-10-04"
+  "reviews": 76362,
+  "checked": "2026-11-22"
  },
  {
   "id": 976310,
@@ -1372,6 +1400,13 @@
   "checked": "2026-10-11"
  },
  {
+  "id": 1040200,
+  "name": "Crime Scene Cleaner",
+  "price": 29.99,
+  "reviews": 33191,
+  "checked": "2026-11-22"
+ },
+ {
   "id": 1043810,
   "name": "Tactical Breach Wizards",
   "price": 19.99,
@@ -1389,36 +1424,36 @@
   "id": 1057090,
   "name": "Ori and the Will of the Wisps",
   "price": 29.99,
-  "reviews": 138224,
-  "checked": "2026-10-04"
+  "reviews": 143714,
+  "checked": "2026-11-22"
  },
  {
   "id": 1062090,
   "name": "Timberborn",
   "price": 34.99,
-  "reviews": 39018,
-  "checked": "2026-10-04"
+  "reviews": 39580,
+  "checked": "2026-11-22"
  },
  {
   "id": 1065310,
   "name": "Evil West",
   "price": 49.99,
-  "reviews": 10283,
-  "checked": "2026-10-04"
+  "reviews": 10404,
+  "checked": "2026-11-22"
  },
  {
   "id": 1066890,
   "name": "Automobilista 2",
   "price": 39.99,
-  "reviews": 12085,
-  "checked": "2026-10-04"
+  "reviews": 12354,
+  "checked": "2026-11-22"
  },
  {
   "id": 1084160,
   "name": "Jagged Alliance 3",
   "price": 44.99,
-  "reviews": 11029,
-  "checked": "2026-10-04"
+  "reviews": 11421,
+  "checked": "2026-11-22"
  },
  {
   "id": 1084600,
@@ -1438,8 +1473,8 @@
   "id": 1096530,
   "name": "Solasta: Crown of the Magister",
   "price": 29.99,
-  "reviews": 19778,
-  "checked": "2026-10-04"
+  "reviews": 20055,
+  "checked": "2026-11-22"
  },
  {
   "id": 1097840,
@@ -1459,8 +1494,8 @@
   "id": 1114150,
   "name": "CarX Street",
   "price": 19.99,
-  "reviews": 17736,
-  "checked": "2026-10-04"
+  "reviews": 18050,
+  "checked": "2026-11-22"
  },
  {
   "id": 1118520,
@@ -1480,8 +1515,8 @@
   "id": 1129580,
   "name": "Medieval Dynasty",
   "price": 34.99,
-  "reviews": 43226,
-  "checked": "2026-10-04"
+  "reviews": 43692,
+  "checked": "2026-11-22"
  },
  {
   "id": 1142710,
@@ -1508,8 +1543,8 @@
   "id": 1145360,
   "name": "Hades",
   "price": 24.99,
-  "reviews": 286467,
-  "checked": "2026-10-04"
+  "reviews": 288156,
+  "checked": "2026-11-22"
  },
  {
   "id": 1149460,
@@ -1547,6 +1582,13 @@
   "checked": "2026-11-01"
  },
  {
+  "id": 1172380,
+  "name": "STAR WARS Jedi: Fallen Order",
+  "price": 39.99,
+  "reviews": 154801,
+  "checked": "2026-11-22"
+ },
+ {
   "id": 1172620,
   "name": "Sea of Thieves: 2026 Edition",
   "price": 39.99,
@@ -1571,8 +1613,8 @@
   "id": 1182900,
   "name": "A Plague Tale: Requiem",
   "price": 49.99,
-  "reviews": 21147,
-  "checked": "2026-10-04"
+  "reviews": 21732,
+  "checked": "2026-11-22"
  },
  {
   "id": 1190000,
@@ -1641,8 +1683,8 @@
   "id": 1233570,
   "name": "Mirror's Edge Catalyst",
   "price": 19.99,
-  "reviews": 14348,
-  "checked": "2026-10-04"
+  "reviews": 15088,
+  "checked": "2026-11-22"
  },
  {
   "id": 1237320,
@@ -1652,11 +1694,25 @@
   "checked": "2026-11-01"
  },
  {
+  "id": 1237950,
+  "name": "STAR WARS Battlefront II",
+  "price": 39.99,
+  "reviews": 88382,
+  "checked": "2026-11-22"
+ },
+ {
   "id": 1237970,
   "name": "Titanfall 2",
   "price": 29.99,
-  "reviews": 256255,
-  "checked": "2026-10-04"
+  "reviews": 258261,
+  "checked": "2026-11-22"
+ },
+ {
+  "id": 1238840,
+  "name": "Battlefield 1",
+  "price": 39.99,
+  "reviews": 203588,
+  "checked": "2026-11-22"
  },
  {
   "id": 1244090,
@@ -1683,8 +1739,8 @@
   "id": 1259420,
   "name": "Days Gone",
   "price": 39.99,
-  "reviews": 82881,
-  "checked": "2026-10-04"
+  "reviews": 83702,
+  "checked": "2026-11-22"
  },
  {
   "id": 1260320,
@@ -1718,8 +1774,8 @@
   "id": 1273400,
   "name": "Construction Simulator",
   "price": 24.99,
-  "reviews": 10788,
-  "checked": "2026-10-04"
+  "reviews": 11466,
+  "checked": "2026-11-22"
  },
  {
   "id": 1282100,
@@ -1851,8 +1907,8 @@
   "id": 1384160,
   "name": "GUILTY GEAR -STRIVE-",
   "price": 39.99,
-  "reviews": 47751,
-  "checked": "2026-10-04"
+  "reviews": 47955,
+  "checked": "2026-11-22"
  },
  {
   "id": 1401590,
@@ -1914,8 +1970,8 @@
   "id": 1466060,
   "name": "Tainted Grail: The Fall of Avalon",
   "price": 44.99,
-  "reviews": 33810,
-  "checked": "2026-10-04"
+  "reviews": 34636,
+  "checked": "2026-11-22"
  },
  {
   "id": 1466860,
@@ -2026,15 +2082,15 @@
   "id": 1593500,
   "name": "God of War",
   "price": 49.99,
-  "reviews": 130056,
-  "checked": "2026-10-04"
+  "reviews": 131403,
+  "checked": "2026-11-22"
  },
  {
   "id": 1599600,
   "name": "PlateUp!",
   "price": 19.99,
-  "reviews": 18599,
-  "checked": "2026-10-04"
+  "reviews": 19311,
+  "checked": "2026-11-22"
  },
  {
   "id": 1601570,
@@ -2047,8 +2103,8 @@
   "id": 1604030,
   "name": "V Rising",
   "price": 34.99,
-  "reviews": 110698,
-  "checked": "2026-10-04"
+  "reviews": 111265,
+  "checked": "2026-11-22"
  },
  {
   "id": 1604270,
@@ -2124,8 +2180,8 @@
   "id": 1659420,
   "name": "UNCHARTED: Legacy of Thieves Collection",
   "price": 49.99,
-  "reviews": 29629,
-  "checked": "2026-10-04"
+  "reviews": 30355,
+  "checked": "2026-11-22"
  },
  {
   "id": 1669000,
@@ -2173,8 +2229,8 @@
   "id": 1693980,
   "name": "Dead Space",
   "price": 59.99,
-  "reviews": 63504,
-  "checked": "2026-10-04"
+  "reviews": 64733,
+  "checked": "2026-11-22"
  },
  {
   "id": 1703340,
@@ -2240,6 +2296,13 @@
   "checked": "2026-11-15"
  },
  {
+  "id": 1796470,
+  "name": "Haste",
+  "price": 19.99,
+  "reviews": 13027,
+  "checked": "2026-11-22"
+ },
+ {
   "id": 1808500,
   "name": "ARC Raiders",
   "price": 39.99,
@@ -2250,8 +2313,8 @@
   "id": 1809540,
   "name": "Nine Sols",
   "price": 29.99,
-  "reviews": 40458,
-  "checked": "2026-10-04"
+  "reviews": 41484,
+  "checked": "2026-11-22"
  },
  {
   "id": 1812450,
@@ -2334,8 +2397,8 @@
   "id": 1895880,
   "name": "Ratchet & Clank: Rift Apart",
   "price": 59.99,
-  "reviews": 11583,
-  "checked": "2026-10-04"
+  "reviews": 11755,
+  "checked": "2026-11-22"
  },
  {
   "id": 1912410,
@@ -2355,8 +2418,8 @@
   "id": 1934680,
   "name": "Age of Mythology: Retold",
   "price": 29.99,
-  "reviews": 21035,
-  "checked": "2026-10-04"
+  "reviews": 21293,
+  "checked": "2026-11-22"
  },
  {
   "id": 1940340,
@@ -2548,6 +2611,13 @@
   "checked": "2026-10-11"
  },
  {
+  "id": 2185060,
+  "name": "Two Point Museum",
+  "price": 29.99,
+  "reviews": 10055,
+  "checked": "2026-11-22"
+ },
+ {
   "id": 2186680,
   "name": "Warhammer 40,000: Rogue Trader",
   "price": 49.99,
@@ -2565,8 +2635,8 @@
   "id": 2198150,
   "name": "Tiny Glade",
   "price": 14.99,
-  "reviews": 22852,
-  "checked": "2026-10-04"
+  "reviews": 23170,
+  "checked": "2026-11-22"
  },
  {
   "id": 2218750,
@@ -2639,6 +2709,13 @@
   "checked": "2026-10-11"
  },
  {
+  "id": 2321470,
+  "name": "Deep Rock Galactic: Survivor",
+  "price": 12.99,
+  "reviews": 46757,
+  "checked": "2026-11-22"
+ },
+ {
   "id": 2322010,
   "name": "God of War Ragnarök",
   "price": 59.99,
@@ -2670,8 +2747,8 @@
   "id": 2379780,
   "name": "Balatro",
   "price": 14.99,
-  "reviews": 161416,
-  "checked": "2026-10-04"
+  "reviews": 163409,
+  "checked": "2026-11-22"
  },
  {
   "id": 2397300,
@@ -2691,22 +2768,22 @@
   "id": 2406770,
   "name": "Bodycam",
   "price": 33.32,
-  "reviews": 64156,
-  "checked": "2026-10-04"
+  "reviews": 74157,
+  "checked": "2026-11-22"
  },
  {
   "id": 2416450,
   "name": "MOUSE: P.I. For Hire",
   "price": 29.99,
-  "reviews": 14803,
-  "checked": "2026-10-04"
+  "reviews": 15249,
+  "checked": "2026-11-22"
  },
  {
   "id": 2420110,
   "name": "Horizon Forbidden West Complete Edition",
   "price": 59.99,
-  "reviews": 20546,
-  "checked": "2026-10-04"
+  "reviews": 20896,
+  "checked": "2026-11-22"
  },
  {
   "id": 2432860,
@@ -2726,8 +2803,8 @@
   "id": 2440510,
   "name": "Forza Motorsport",
   "price": 69.99,
-  "reviews": 12185,
-  "checked": "2026-10-04"
+  "reviews": 12334,
+  "checked": "2026-11-22"
  },
  {
   "id": 2444750,
@@ -2740,8 +2817,8 @@
   "id": 2456740,
   "name": "inZOI",
   "price": 39.99,
-  "reviews": 30289,
-  "checked": "2026-10-04"
+  "reviews": 30810,
+  "checked": "2026-11-22"
  },
  {
   "id": 2457220,
@@ -2788,23 +2865,23 @@
  {
   "id": 2552430,
   "name": "KINGDOM HEARTS -HD 1.5+2.5 ReMIX-",
-  "price": 49.99,
-  "reviews": 10852,
-  "checked": "2026-10-04"
+  "price": 39.99,
+  "reviews": 11439,
+  "checked": "2026-11-22"
  },
  {
   "id": 2567870,
   "name": "Chained Together",
   "price": 4.99,
-  "reviews": 54973,
-  "checked": "2026-10-04"
+  "reviews": 55697,
+  "checked": "2026-11-22"
  },
  {
   "id": 2584270,
   "name": "Mortal Shell II",
   "price": 49.99,
-  "reviews": 19829,
-  "checked": "2026-10-04"
+  "reviews": 21345,
+  "checked": "2026-11-22"
  },
  {
   "id": 2605790,
@@ -2817,8 +2894,8 @@
   "id": 2622380,
   "name": "ELDEN RING NIGHTREIGN",
   "price": 39.99,
-  "reviews": 129907,
-  "checked": "2026-10-04"
+  "reviews": 130764,
+  "checked": "2026-11-22"
  },
  {
   "id": 2623190,
@@ -2838,8 +2915,8 @@
   "id": 2634950,
   "name": "Tokyo Xtreme Racer",
   "price": 49.99,
-  "reviews": 15340,
-  "checked": "2026-10-04"
+  "reviews": 15468,
+  "checked": "2026-11-22"
  },
  {
   "id": 2638890,
@@ -2880,15 +2957,15 @@
   "id": 2677660,
   "name": "Indiana Jones and the Great Circle",
   "price": 69.99,
-  "reviews": 13141,
-  "checked": "2026-10-04"
+  "reviews": 13415,
+  "checked": "2026-11-22"
  },
  {
   "id": 2680010,
   "name": "The First Berserker: Khazan",
   "price": 59.99,
-  "reviews": 21236,
-  "checked": "2026-10-04"
+  "reviews": 21534,
+  "checked": "2026-11-22"
  },
  {
   "id": 2688950,
@@ -2922,8 +2999,8 @@
   "id": 2806050,
   "name": "Halo: Campaign Evolved",
   "price": 49.99,
-  "reviews": 12790,
-  "checked": "2026-10-04"
+  "reviews": 13079,
+  "checked": "2026-11-22"
  },
  {
   "id": 2807960,
@@ -2992,8 +3069,8 @@
   "id": 2968420,
   "name": "PowerWash Simulator 2",
   "price": 24.99,
-  "reviews": 11035,
-  "checked": "2026-10-04"
+  "reviews": 11276,
+  "checked": "2026-11-22"
  },
  {
   "id": 3008130,
@@ -3048,8 +3125,8 @@
   "id": 3070070,
   "name": "TCG Card Shop Simulator",
   "price": 19.99,
-  "reviews": 47950,
-  "checked": "2026-10-04"
+  "reviews": 48728,
+  "checked": "2026-11-22"
  },
  {
   "id": 3079210,
@@ -3069,8 +3146,8 @@
   "id": 3124540,
   "name": "Far Far West",
   "price": 19.99,
-  "reviews": 31814,
-  "checked": "2026-10-04"
+  "reviews": 33522,
+  "checked": "2026-11-22"
  },
  {
   "id": 3159330,
@@ -3153,8 +3230,8 @@
   "id": 3357650,
   "name": "PRAGMATA",
   "price": 59.99,
-  "reviews": 33576,
-  "checked": "2026-10-04"
+  "reviews": 34831,
+  "checked": "2026-11-22"
  },
  {
   "id": 3404260,
@@ -3167,8 +3244,8 @@
   "id": 3405340,
   "name": "Megabonk",
   "price": 9.99,
-  "reviews": 100837,
-  "checked": "2026-10-04"
+  "reviews": 101876,
+  "checked": "2026-11-22"
  },
  {
   "id": 3405690,
@@ -3181,8 +3258,8 @@
   "id": 3419520,
   "name": "Quarantine Zone: The Last Check",
   "price": 19.99,
-  "reviews": 11963,
-  "checked": "2026-10-04"
+  "reviews": 12755,
+  "checked": "2026-11-22"
  },
  {
   "id": 3450310,
@@ -3209,8 +3286,8 @@
   "id": 3552140,
   "name": "Retro Rewind - Video Store Simulator",
   "price": 19.9,
-  "reviews": 10319,
-  "checked": "2026-10-04"
+  "reviews": 11214,
+  "checked": "2026-11-22"
  },
  {
   "id": 3556750,
@@ -3258,8 +3335,8 @@
   "id": 3764200,
   "name": "Resident Evil Requiem",
   "price": 69.99,
-  "reviews": 108056,
-  "checked": "2026-10-04"
+  "reviews": 110886,
+  "checked": "2026-11-22"
  },
  {
   "id": 3768760,
@@ -3286,22 +3363,22 @@
   "id": 3948120,
   "name": "Scritchy Scratchy",
   "price": 6.99,
-  "reviews": 16175,
-  "checked": "2026-10-04"
+  "reviews": 17812,
+  "checked": "2026-11-22"
  },
  {
   "id": 3949040,
   "name": "RV There Yet?",
   "price": 7.99,
-  "reviews": 74881,
-  "checked": "2026-10-04"
+  "reviews": 77822,
+  "checked": "2026-11-22"
  },
  {
   "id": 4001890,
   "name": "How to Fish",
   "price": 7.99,
-  "reviews": 66626,
-  "checked": "2026-10-04"
+  "reviews": 79268,
+  "checked": "2026-11-22"
  },
  {
   "id": 4019220,
@@ -3328,8 +3405,8 @@
   "id": 4197610,
   "name": "Librarian: Tidy Up the Arcane Library!",
   "price": 5.99,
-  "reviews": 25186,
-  "checked": "2026-10-04"
+  "reviews": 26631,
+  "checked": "2026-11-22"
  },
  {
   "id": 4348910,
@@ -3379,5 +3456,12 @@
   "price": 5.99,
   "reviews": 81047,
   "checked": "2026-10-25"
+ },
+ {
+  "id": 5335510,
+  "name": "Moon Sweepers",
+  "price": 8.99,
+  "reviews": 10392,
+  "checked": "2026-11-22"
  }
 ]
