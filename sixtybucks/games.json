@@ -1022,6 +1022,13 @@
   "checked": "2026-11-01"
  },
  {
+  "id": 632470,
+  "name": "Disco Elysium - The Final Cut",
+  "price": 39.99,
+  "reviews": 119791,
+  "checked": "2026-11-29"
+ },
+ {
   "id": 633230,
   "name": "NARUTO TO BORUTO: SHINOBI STRIKER",
   "price": 39.99,
@@ -1074,8 +1081,8 @@
   "id": 690830,
   "name": "Foundation",
   "price": 34.99,
-  "reviews": 23160,
-  "checked": "2026-10-11"
+  "reviews": 23605,
+  "checked": "2026-11-29"
  },
  {
   "id": 699130,
@@ -1176,6 +1183,13 @@
   "checked": "2026-11-01"
  },
  {
+  "id": 784150,
+  "name": "Workers & Resources: Soviet Republic",
+  "price": 39.99,
+  "reviews": 26205,
+  "checked": "2026-11-29"
+ },
+ {
   "id": 805550,
   "name": "Assetto Corsa Competizione",
   "price": 39.99,
@@ -1221,8 +1235,8 @@
   "id": 880940,
   "name": "Pummel Party",
   "price": 14.99,
-  "reviews": 46264,
-  "checked": "2026-10-11"
+  "reviews": 46445,
+  "checked": "2026-11-29"
  },
  {
   "id": 881020,
@@ -1396,8 +1410,8 @@
   "id": 1030300,
   "name": "Hollow Knight: Silksong",
   "price": 19.99,
-  "reviews": 389201,
-  "checked": "2026-10-11"
+  "reviews": 400919,
+  "checked": "2026-11-29"
  },
  {
   "id": 1040200,
@@ -1530,7 +1544,7 @@
   "name": "Ready or Not",
   "price": 49.99,
   "reviews": 267229,
-  "checked": "2026-10-11"
+  "checked": "2026-11-29"
  },
  {
   "id": 1145350,
@@ -1620,8 +1634,8 @@
   "id": 1190000,
   "name": "Car Mechanic Simulator 2021",
   "price": 24.99,
-  "reviews": 37219,
-  "checked": "2026-10-11"
+  "reviews": 37933,
+  "checked": "2026-11-29"
  },
  {
   "id": 1190970,
@@ -1662,8 +1676,8 @@
   "id": 1222140,
   "name": "Detroit: Become Human",
   "price": 39.99,
-  "reviews": 229734,
-  "checked": "2026-10-11"
+  "reviews": 234954,
+  "checked": "2026-11-29"
  },
  {
   "id": 1222680,
@@ -1760,8 +1774,8 @@
   "id": 1272080,
   "name": "PAYDAY 3",
   "price": 29.99,
-  "reviews": 49620,
-  "checked": "2026-10-11"
+  "reviews": 51560,
+  "checked": "2026-11-29"
  },
  {
   "id": 1272320,
@@ -1879,8 +1893,8 @@
   "id": 1363080,
   "name": "Manor Lords",
   "price": 39.99,
-  "reviews": 77559,
-  "checked": "2026-10-11"
+  "reviews": 78989,
+  "checked": "2026-11-29"
  },
  {
   "id": 1364780,
@@ -1942,15 +1956,15 @@
   "id": 1449690,
   "name": "The Walking Dead: The Telltale Definitive Series",
   "price": 49.99,
-  "reviews": 36939,
-  "checked": "2026-10-11"
+  "reviews": 38946,
+  "checked": "2026-11-29"
  },
  {
   "id": 1458140,
   "name": "Pacific Drive",
   "price": 44.99,
-  "reviews": 21675,
-  "checked": "2026-10-11"
+  "reviews": 22025,
+  "checked": "2026-11-29"
  },
  {
   "id": 1462040,
@@ -1963,8 +1977,8 @@
   "id": 1465360,
   "name": "SnowRunner",
   "price": 29.99,
-  "reviews": 46788,
-  "checked": "2026-10-11"
+  "reviews": 48282,
+  "checked": "2026-11-29"
  },
  {
   "id": 1466060,
@@ -1984,15 +1998,15 @@
   "id": 1478500,
   "name": "Big Walk",
   "price": 19.99,
-  "reviews": 37385,
-  "checked": "2026-10-11"
+  "reviews": 54107,
+  "checked": "2026-11-29"
  },
  {
   "id": 1486920,
   "name": "Tempest Rising",
-  "price": 54.99,
-  "reviews": 10025,
-  "checked": "2026-10-11"
+  "price": 39.99,
+  "reviews": 10247,
+  "checked": "2026-11-29"
  },
  {
   "id": 1496790,
@@ -2005,8 +2019,8 @@
   "id": 1501750,
   "name": "Lords of the Fallen",
   "price": 29.99,
-  "reviews": 38196,
-  "checked": "2026-10-11"
+  "reviews": 38853,
+  "checked": "2026-11-29"
  },
  {
   "id": 1525700,
@@ -2033,8 +2047,8 @@
   "id": 1549970,
   "name": "Aliens: Fireteam Elite",
   "price": 29.99,
-  "reviews": 21721,
-  "checked": "2026-10-11"
+  "reviews": 21811,
+  "checked": "2026-11-29"
  },
  {
   "id": 1551360,
@@ -2047,8 +2061,8 @@
   "id": 1562430,
   "name": "DREDGE",
   "price": 26.99,
-  "reviews": 47972,
-  "checked": "2026-10-11"
+  "reviews": 48850,
+  "checked": "2026-11-29"
  },
  {
   "id": 1569580,
@@ -2110,8 +2124,8 @@
   "id": 1604270,
   "name": "Broken Arrow",
   "price": 49.99,
-  "reviews": 29966,
-  "checked": "2026-10-11"
+  "reviews": 30650,
+  "checked": "2026-11-29"
  },
  {
   "id": 1611600,
@@ -2131,8 +2145,8 @@
   "id": 1621690,
   "name": "Core Keeper",
   "price": 19.99,
-  "reviews": 50506,
-  "checked": "2026-10-11"
+  "reviews": 51817,
+  "checked": "2026-11-29"
  },
  {
   "id": 1623730,
@@ -2156,18 +2170,25 @@
   "checked": "2026-10-25"
  },
  {
+  "id": 1631270,
+  "name": "StarRupture",
+  "price": 19.99,
+  "reviews": 12993,
+  "checked": "2026-11-29"
+ },
+ {
   "id": 1643320,
   "name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-  "price": 59.99,
-  "reviews": 108403,
-  "checked": "2026-10-11"
+  "price": 79.99,
+  "reviews": 111108,
+  "checked": "2026-11-29"
  },
  {
   "id": 1657630,
   "name": "Slime Rancher 2",
   "price": 29.99,
-  "reviews": 43979,
-  "checked": "2026-10-11"
+  "reviews": 44793,
+  "checked": "2026-11-29"
  },
  {
   "id": 1659040,
@@ -2187,15 +2208,15 @@
   "id": 1669000,
   "name": "Age of Wonders 4",
   "price": 49.99,
-  "reviews": 17176,
-  "checked": "2026-10-11"
+  "reviews": 17666,
+  "checked": "2026-11-29"
  },
  {
   "id": 1671210,
   "name": "DELTARUNE",
   "price": 24.99,
-  "reviews": 127568,
-  "checked": "2026-10-11"
+  "reviews": 133071,
+  "checked": "2026-11-29"
  },
  {
   "id": 1672970,
@@ -2222,8 +2243,8 @@
   "id": 1681430,
   "name": "RoboCop: Rogue City",
   "price": 44.99,
-  "reviews": 28538,
-  "checked": "2026-10-11"
+  "reviews": 29247,
+  "checked": "2026-11-29"
  },
  {
   "id": 1693980,
@@ -2236,8 +2257,8 @@
   "id": 1703340,
   "name": "The Stanley Parable: Ultra Deluxe",
   "price": 24.99,
-  "reviews": 34439,
-  "checked": "2026-10-11"
+  "reviews": 34662,
+  "checked": "2026-11-29"
  },
  {
   "id": 1757300,
@@ -2263,30 +2284,30 @@
  {
   "id": 1778820,
   "name": "TEKKEN 8",
-  "price": 39.99,
-  "reviews": 47784,
-  "checked": "2026-10-11"
+  "price": 49.99,
+  "reviews": 48528,
+  "checked": "2026-11-29"
  },
  {
   "id": 1782120,
   "name": "ZERO Sievert",
   "price": 19.99,
-  "reviews": 14460,
-  "checked": "2026-10-11"
+  "reviews": 14704,
+  "checked": "2026-11-29"
  },
  {
   "id": 1783560,
   "name": "The Last Caretaker",
   "price": 34.99,
-  "reviews": 13470,
-  "checked": "2026-10-11"
+  "reviews": 14544,
+  "checked": "2026-11-29"
  },
  {
   "id": 1790600,
   "name": "DRAGON BALL: Sparking! ZERO",
   "price": 49.99,
-  "reviews": 50639,
-  "checked": "2026-10-11"
+  "reviews": 50937,
+  "checked": "2026-11-29"
  },
  {
   "id": 1794680,
@@ -2303,11 +2324,18 @@
   "checked": "2026-11-22"
  },
  {
+  "id": 1799840,
+  "name": "Queen's Domain",
+  "price": 19.99,
+  "reviews": 13888,
+  "checked": "2026-11-29"
+ },
+ {
   "id": 1808500,
   "name": "ARC Raiders",
   "price": 39.99,
-  "reviews": 302290,
-  "checked": "2026-10-11"
+  "reviews": 313734,
+  "checked": "2026-11-29"
  },
  {
   "id": 1809540,
@@ -2327,15 +2355,22 @@
   "id": 1817070,
   "name": "Marvel’s Spider-Man Remastered",
   "price": 59.99,
-  "reviews": 103270,
-  "checked": "2026-10-11"
+  "reviews": 105254,
+  "checked": "2026-11-29"
  },
  {
   "id": 1817190,
   "name": "Marvel’s Spider-Man: Miles Morales",
   "price": 49.99,
-  "reviews": 39688,
-  "checked": "2026-10-11"
+  "reviews": 40365,
+  "checked": "2026-11-29"
+ },
+ {
+  "id": 1817230,
+  "name": "Hi-Fi RUSH",
+  "price": 39.99,
+  "reviews": 27670,
+  "checked": "2026-11-29"
  },
  {
   "id": 1824220,
@@ -2348,8 +2383,8 @@
   "id": 1846380,
   "name": "Need for Speed Unbound",
   "price": 69.99,
-  "reviews": 50226,
-  "checked": "2026-10-11"
+  "reviews": 50799,
+  "checked": "2026-11-29"
  },
  {
   "id": 1850570,
@@ -2362,8 +2397,8 @@
   "id": 1857950,
   "name": "VEIN",
   "price": 19.99,
-  "reviews": 11864,
-  "checked": "2026-10-11"
+  "reviews": 12518,
+  "checked": "2026-11-29"
  },
  {
   "id": 1867240,
@@ -2383,8 +2418,8 @@
   "id": 1874880,
   "name": "Arma Reforger",
   "price": 39.99,
-  "reviews": 52489,
-  "checked": "2026-10-11"
+  "reviews": 54271,
+  "checked": "2026-11-29"
  },
  {
   "id": 1888930,
@@ -2439,15 +2474,15 @@
   "id": 1943950,
   "name": "Escape the Backrooms",
   "price": 9.99,
-  "reviews": 139066,
-  "checked": "2026-10-11"
+  "reviews": 142542,
+  "checked": "2026-11-29"
  },
  {
   "id": 1962700,
   "name": "Subnautica 2",
   "price": 29.99,
-  "reviews": 117839,
-  "checked": "2026-10-11"
+  "reviews": 130994,
+  "checked": "2026-11-29"
  },
  {
   "id": 1966720,
@@ -2481,29 +2516,29 @@
   "id": 1985810,
   "name": "Call of Duty: Black Ops Cold War",
   "price": 59.99,
-  "reviews": 22178,
-  "checked": "2026-10-11"
+  "reviews": 22567,
+  "checked": "2026-11-29"
  },
  {
   "id": 2000950,
   "name": "Call of Duty: Modern Warfare",
   "price": 59.99,
-  "reviews": 43678,
-  "checked": "2026-10-11"
+  "reviews": 44377,
+  "checked": "2026-11-29"
  },
  {
   "id": 2001120,
   "name": "Split Fiction",
   "price": 49.99,
-  "reviews": 79105,
-  "checked": "2026-10-11"
+  "reviews": 80057,
+  "checked": "2026-11-29"
  },
  {
   "id": 2005010,
   "name": "Warhammer 40,000: Boltgun",
   "price": 21.99,
-  "reviews": 15852,
-  "checked": "2026-10-11"
+  "reviews": 16127,
+  "checked": "2026-11-29"
  },
  {
   "id": 2050650,
@@ -2511,6 +2546,13 @@
   "price": 39.99,
   "reviews": 192465,
   "checked": "2026-10-25"
+ },
+ {
+  "id": 2057760,
+  "name": "Esoteric Ebb",
+  "price": 24.99,
+  "reviews": 10461,
+  "checked": "2026-11-29"
  },
  {
   "id": 2062430,
@@ -2530,15 +2572,15 @@
   "id": 2075800,
   "name": "STAR WARS Zero Company",
   "price": 49.99,
-  "reviews": 22193,
-  "checked": "2026-10-11"
+  "reviews": 24816,
+  "checked": "2026-11-29"
  },
  {
   "id": 2104890,
   "name": "RoadCraft",
   "price": 39.99,
-  "reviews": 13631,
-  "checked": "2026-10-11"
+  "reviews": 14001,
+  "checked": "2026-11-29"
  },
  {
   "id": 2113850,
@@ -2555,11 +2597,18 @@
   "checked": "2026-10-18"
  },
  {
+  "id": 2124490,
+  "name": "SILENT HILL 2",
+  "price": 69.99,
+  "reviews": 45210,
+  "checked": "2026-11-29"
+ },
+ {
   "id": 2138710,
   "name": "Sifu",
   "price": 39.99,
-  "reviews": 21885,
-  "checked": "2026-10-11"
+  "reviews": 22746,
+  "checked": "2026-11-29"
  },
  {
   "id": 2138720,
@@ -2579,15 +2628,15 @@
   "id": 2142790,
   "name": "Fields of Mistria",
   "price": 13.99,
-  "reviews": 32955,
-  "checked": "2026-10-11"
+  "reviews": 37441,
+  "checked": "2026-11-29"
  },
  {
   "id": 2162800,
   "name": "shapez 2 - Factory",
   "price": 29.99,
-  "reviews": 14000,
-  "checked": "2026-10-11"
+  "reviews": 15007,
+  "checked": "2026-11-29"
  },
  {
   "id": 2163330,
@@ -2600,15 +2649,15 @@
   "id": 2168680,
   "name": "Nuclear Option",
   "price": 19.99,
-  "reviews": 10596,
-  "checked": "2026-10-11"
+  "reviews": 11341,
+  "checked": "2026-11-29"
  },
  {
   "id": 2183900,
   "name": "Warhammer 40,000: Space Marine 2",
   "price": 59.99,
-  "reviews": 171561,
-  "checked": "2026-10-11"
+  "reviews": 177511,
+  "checked": "2026-11-29"
  },
  {
   "id": 2185060,
@@ -2621,8 +2670,8 @@
   "id": 2186680,
   "name": "Warhammer 40,000: Rogue Trader",
   "price": 49.99,
-  "reviews": 34181,
-  "checked": "2026-10-11"
+  "reviews": 35397,
+  "checked": "2026-11-29"
  },
  {
   "id": 2186990,
@@ -2639,6 +2688,13 @@
   "checked": "2026-11-22"
  },
  {
+  "id": 2215200,
+  "name": "LEGO Batman: Legacy of the Dark Knight",
+  "price": 69.99,
+  "reviews": 10229,
+  "checked": "2026-11-29"
+ },
+ {
   "id": 2218750,
   "name": "Halls of Torment",
   "price": 6.66,
@@ -2649,8 +2705,8 @@
   "id": 2221490,
   "name": "Tom Clancy’s The Division 2",
   "price": 29.99,
-  "reviews": 33445,
-  "checked": "2026-10-11"
+  "reviews": 34906,
+  "checked": "2026-11-29"
  },
  {
   "id": 2231380,
@@ -2670,15 +2726,15 @@
   "id": 2246340,
   "name": "Monster Hunter Wilds",
   "price": 39.99,
-  "reviews": 202752,
-  "checked": "2026-10-11"
+  "reviews": 205385,
+  "checked": "2026-11-29"
  },
  {
   "id": 2273430,
   "name": "BlazBlue Entropy Effect",
   "price": 19.99,
-  "reviews": 30745,
-  "checked": "2026-10-11"
+  "reviews": 31156,
+  "checked": "2026-11-29"
  },
  {
   "id": 2277560,
@@ -2691,8 +2747,8 @@
   "id": 2288340,
   "name": "ACE COMBAT 8: WINGS OF THEVE",
   "price": 69.99,
-  "reviews": 13962,
-  "checked": "2026-10-11"
+  "reviews": 24501,
+  "checked": "2026-11-29"
  },
  {
   "id": 2290180,
@@ -2704,9 +2760,9 @@
  {
   "id": 2300320,
   "name": "Farming Simulator 25",
-  "price": 29.99,
-  "reviews": 40644,
-  "checked": "2026-10-11"
+  "price": 24.99,
+  "reviews": 42676,
+  "checked": "2026-11-29"
  },
  {
   "id": 2321470,
@@ -2726,22 +2782,22 @@
   "id": 2344520,
   "name": "Diablo IV",
   "price": 49.99,
-  "reviews": 61389,
-  "checked": "2026-10-11"
+  "reviews": 62622,
+  "checked": "2026-11-29"
  },
  {
   "id": 2358720,
   "name": "Black Myth: Wukong",
   "price": 59.99,
-  "reviews": 882499,
-  "checked": "2026-10-11"
+  "reviews": 886000,
+  "checked": "2026-11-29"
  },
  {
   "id": 2369390,
   "name": "Far Cry 6",
   "price": 59.99,
-  "reviews": 35765,
-  "checked": "2026-10-11"
+  "reviews": 37577,
+  "checked": "2026-11-29"
  },
  {
   "id": 2379780,
@@ -2754,15 +2810,15 @@
   "id": 2397300,
   "name": "Half Sword",
   "price": 24.99,
-  "reviews": 29466,
-  "checked": "2026-10-11"
+  "reviews": 32604,
+  "checked": "2026-11-29"
  },
  {
   "id": 2399420,
   "name": "Le Mans Ultimate",
   "price": 39.99,
-  "reviews": 15512,
-  "checked": "2026-10-11"
+  "reviews": 16050,
+  "checked": "2026-11-29"
  },
  {
   "id": 2406770,
@@ -2824,15 +2880,15 @@
   "id": 2457220,
   "name": "Avowed",
   "price": 49.99,
-  "reviews": 12754,
-  "checked": "2026-10-11"
+  "reviews": 12926,
+  "checked": "2026-11-29"
  },
  {
   "id": 2483190,
   "name": "Forza Horizon 6",
   "price": 69.99,
-  "reviews": 89826,
-  "checked": "2026-10-11"
+  "reviews": 102200,
+  "checked": "2026-11-29"
  },
  {
   "id": 2486820,
@@ -2840,6 +2896,13 @@
   "price": 39.99,
   "reviews": 11685,
   "checked": "2026-10-11"
+ },
+ {
+  "id": 2495100,
+  "name": "Hello Kitty Island Adventure",
+  "price": 39.99,
+  "reviews": 10239,
+  "checked": "2026-11-29"
  },
  {
   "id": 2513280,
@@ -3050,6 +3113,13 @@
   "price": 29.99,
   "reviews": 10328,
   "checked": "2026-10-18"
+ },
+ {
+  "id": 2947440,
+  "name": "SILENT HILL f",
+  "price": 69.99,
+  "reviews": 19912,
+  "checked": "2026-11-29"
  },
  {
   "id": 2950790,
@@ -3388,6 +3458,13 @@
   "checked": "2026-10-11"
  },
  {
+  "id": 4069520,
+  "name": "Super Battle Golf",
+  "price": 12.99,
+  "reviews": 10802,
+  "checked": "2026-11-29"
+ },
+ {
   "id": 4080220,
   "name": "EA SPORTS FC 27",
   "price": 69.99,
@@ -3407,6 +3484,13 @@
   "price": 5.99,
   "reviews": 26631,
   "checked": "2026-11-22"
+ },
+ {
+  "id": 4231820,
+  "name": "Castlevania: Belmont's Curse",
+  "price": 29.99,
+  "reviews": 10296,
+  "checked": "2026-11-29"
  },
  {
   "id": 4348910,
@@ -3449,6 +3533,13 @@
   "price": 29.99,
   "reviews": 11299,
   "checked": "2026-10-18"
+ },
+ {
+  "id": 4576490,
+  "name": "Casualties: Unknown",
+  "price": 22.99,
+  "reviews": 10810,
+  "checked": "2026-11-29"
  },
  {
   "id": 4704690,
