@@ -1,228 +1,4 @@
 {
- "2026-10-15": [
-  {
-   "id": 1466060,
-   "name": "Tainted Grail: The Fall of Avalon",
-   "price": 44.99
-  },
-  {
-   "id": 1593500,
-   "name": "God of War",
-   "price": 49.99
-  },
-  {
-   "id": 1599600,
-   "name": "PlateUp!",
-   "price": 19.99
-  },
-  {
-   "id": 1604030,
-   "name": "V Rising",
-   "price": 34.99
-  },
-  {
-   "id": 1659420,
-   "name": "UNCHARTED: Legacy of Thieves Collection",
-   "price": 49.99
-  },
-  {
-   "id": 1693980,
-   "name": "Dead Space",
-   "price": 59.99
-  }
- ],
- "2026-10-16": [
-  {
-   "id": 1809540,
-   "name": "Nine Sols",
-   "price": 29.99
-  },
-  {
-   "id": 1895880,
-   "name": "Ratchet & Clank: Rift Apart",
-   "price": 59.99
-  },
-  {
-   "id": 1934680,
-   "name": "Age of Mythology: Retold",
-   "price": 29.99
-  },
-  {
-   "id": 2198150,
-   "name": "Tiny Glade",
-   "price": 14.99
-  },
-  {
-   "id": 2420110,
-   "name": "Horizon Forbidden West Complete Edition",
-   "price": 59.99
-  },
-  {
-   "id": 3419520,
-   "name": "Quarantine Zone: The Last Check",
-   "price": 19.99
-  }
- ],
- "2026-10-17": [
-  {
-   "id": 3552140,
-   "name": "Retro Rewind - Video Store Simulator",
-   "price": 19.9
-  },
-  {
-   "id": 550,
-   "name": "Left 4 Dead 2",
-   "price": 9.99
-  },
-  {
-   "id": 22320,
-   "name": "The Elder Scrolls III: Morrowind Game of the Year Edition",
-   "price": 14.99
-  },
-  {
-   "id": 22370,
-   "name": "Fallout 3: Game of the Year Edition",
-   "price": 19.99
-  },
-  {
-   "id": 22380,
-   "name": "Fallout: New Vegas",
-   "price": 9.99
-  },
-  {
-   "id": 42700,
-   "name": "Call of Duty: Black Ops",
-   "price": 39.99
-  }
- ],
- "2026-10-18": [
-  {
-   "id": 285900,
-   "name": "Gang Beasts",
-   "price": 19.99
-  },
-  {
-   "id": 322170,
-   "name": "Geometry Dash",
-   "price": 4.99
-  },
-  {
-   "id": 367520,
-   "name": "Hollow Knight",
-   "price": 14.99
-  },
-  {
-   "id": 457140,
-   "name": "Oxygen Not Included",
-   "price": 24.99
-  },
-  {
-   "id": 508440,
-   "name": "Totally Accurate Battle Simulator",
-   "price": 19.99
-  },
-  {
-   "id": 535930,
-   "name": "Two Point Hospital",
-   "price": 29.99
-  }
- ],
- "2026-10-19": [
-  {
-   "id": 655500,
-   "name": "MX Bikes",
-   "price": 34.99
-  },
-  {
-   "id": 690830,
-   "name": "Foundation",
-   "price": 34.99
-  },
-  {
-   "id": 880940,
-   "name": "Pummel Party",
-   "price": 14.99
-  },
-  {
-   "id": 1030300,
-   "name": "Hollow Knight: Silksong",
-   "price": 19.99
-  },
-  {
-   "id": 1144200,
-   "name": "Ready or Not",
-   "price": 49.99
-  },
-  {
-   "id": 1486920,
-   "name": "Tempest Rising",
-   "price": 54.99
-  }
- ],
- "2026-10-20": [
-  {
-   "id": 2138710,
-   "name": "Sifu",
-   "price": 39.99
-  },
-  {
-   "id": 2168680,
-   "name": "Nuclear Option",
-   "price": 19.99
-  },
-  {
-   "id": 2288340,
-   "name": "ACE COMBAT 8: WINGS OF THEVE",
-   "price": 69.99
-  },
-  {
-   "id": 2881650,
-   "name": "Content Warning",
-   "price": 7.99
-  },
-  {
-   "id": 3669870,
-   "name": "CONTROL Resonant",
-   "price": 59.99
-  },
-  {
-   "id": 3812600,
-   "name": "ReStory: Chill Electronics Repairs",
-   "price": 19.99
-  }
- ],
- "2026-10-21": [
-  {
-   "id": 4019220,
-   "name": "Dressmaker",
-   "price": 14.99
-  },
-  {
-   "id": 205100,
-   "name": "Dishonored",
-   "price": 9.99
-  },
-  {
-   "id": 214950,
-   "name": "Total War: ROME II - Emperor Edition",
-   "price": 59.99
-  },
-  {
-   "id": 218620,
-   "name": "PAYDAY 2",
-   "price": 9.99
-  },
-  {
-   "id": 236850,
-   "name": "Europa Universalis IV",
-   "price": 49.99
-  },
-  {
-   "id": 255710,
-   "name": "Cities: Skylines",
-   "price": 29.99
-  }
- ],
  "2026-10-22": [
   {
    "id": 275850,
@@ -1885,6 +1661,230 @@
    "id": 1057090,
    "name": "Ori and the Will of the Wisps",
    "price": 29.99
+  }
+ ],
+ "2026-12-13": [
+  {
+   "id": 1268750,
+   "name": "Starship Troopers: Extermination",
+   "price": 29.99
+  },
+  {
+   "id": 1385380,
+   "name": "Across the Obelisk",
+   "price": 19.99
+  },
+  {
+   "id": 1430190,
+   "name": "Killing Floor 3",
+   "price": 39.99
+  },
+  {
+   "id": 1574820,
+   "name": "Until Then",
+   "price": 19.99
+  },
+  {
+   "id": 2646460,
+   "name": "Soulmask",
+   "price": 29.99
+  },
+  {
+   "id": 2904000,
+   "name": "The Spell Brigade",
+   "price": 12.99
+  }
+ ],
+ "2026-12-14": [
+  {
+   "id": 550,
+   "name": "Left 4 Dead 2",
+   "price": 9.99
+  },
+  {
+   "id": 22320,
+   "name": "The Elder Scrolls III: Morrowind Game of the Year Edition",
+   "price": 14.99
+  },
+  {
+   "id": 22370,
+   "name": "Fallout 3: Game of the Year Edition",
+   "price": 19.99
+  },
+  {
+   "id": 22380,
+   "name": "Fallout: New Vegas",
+   "price": 9.99
+  },
+  {
+   "id": 42700,
+   "name": "Call of Duty: Black Ops",
+   "price": 39.99
+  },
+  {
+   "id": 205100,
+   "name": "Dishonored",
+   "price": 9.99
+  }
+ ],
+ "2026-12-15": [
+  {
+   "id": 214950,
+   "name": "Total War: ROME II - Emperor Edition",
+   "price": 29.99
+  },
+  {
+   "id": 218620,
+   "name": "PAYDAY 2",
+   "price": 9.99
+  },
+  {
+   "id": 236850,
+   "name": "Europa Universalis IV",
+   "price": 49.99
+  },
+  {
+   "id": 255710,
+   "name": "Cities: Skylines",
+   "price": 29.99
+  },
+  {
+   "id": 285900,
+   "name": "Gang Beasts",
+   "price": 19.99
+  },
+  {
+   "id": 322170,
+   "name": "Geometry Dash",
+   "price": 4.99
+  }
+ ],
+ "2026-12-16": [
+  {
+   "id": 367520,
+   "name": "Hollow Knight",
+   "price": 14.99
+  },
+  {
+   "id": 457140,
+   "name": "Oxygen Not Included",
+   "price": 24.99
+  },
+  {
+   "id": 508440,
+   "name": "Totally Accurate Battle Simulator",
+   "price": 19.99
+  },
+  {
+   "id": 535930,
+   "name": "Two Point Hospital",
+   "price": 29.99
+  },
+  {
+   "id": 655500,
+   "name": "MX Bikes",
+   "price": 34.99
+  },
+  {
+   "id": 690830,
+   "name": "Foundation",
+   "price": 34.99
+  }
+ ],
+ "2026-12-17": [
+  {
+   "id": 880940,
+   "name": "Pummel Party",
+   "price": 14.99
+  },
+  {
+   "id": 1030300,
+   "name": "Hollow Knight: Silksong",
+   "price": 19.99
+  },
+  {
+   "id": 1066890,
+   "name": "Automobilista 2",
+   "price": 39.99
+  },
+  {
+   "id": 1084160,
+   "name": "Jagged Alliance 3",
+   "price": 44.99
+  },
+  {
+   "id": 1096530,
+   "name": "Solasta: Crown of the Magister",
+   "price": 29.99
+  },
+  {
+   "id": 1097840,
+   "name": "Gears 5",
+   "price": 29.99
+  }
+ ],
+ "2026-12-18": [
+  {
+   "id": 1118520,
+   "name": "Paralives",
+   "price": 39.99
+  },
+  {
+   "id": 1142710,
+   "name": "Total War: WARHAMMER III",
+   "price": 59.99
+  },
+  {
+   "id": 1144200,
+   "name": "Ready or Not",
+   "price": 49.99
+  },
+  {
+   "id": 1145360,
+   "name": "Hades",
+   "price": 24.99
+  },
+  {
+   "id": 1149460,
+   "name": "ICARUS",
+   "price": 34.99
+  },
+  {
+   "id": 1233570,
+   "name": "Mirror's Edge Catalyst",
+   "price": 19.99
+  }
+ ],
+ "2026-12-19": [
+  {
+   "id": 1237970,
+   "name": "Titanfall 2",
+   "price": 29.99
+  },
+  {
+   "id": 1259420,
+   "name": "Days Gone",
+   "price": 39.99
+  },
+  {
+   "id": 1273400,
+   "name": "Construction Simulator",
+   "price": 24.99
+  },
+  {
+   "id": 1384160,
+   "name": "GUILTY GEAR -STRIVE-",
+   "price": 39.99
+  },
+  {
+   "id": 1466060,
+   "name": "Tainted Grail: The Fall of Avalon",
+   "price": 44.99
+  },
+  {
+   "id": 1486920,
+   "name": "Tempest Rising",
+   "price": 39.99
   }
  ]
 }
