@@ -1,228 +1,4 @@
 {
- "2026-10-22": [
-  {
-   "id": 275850,
-   "name": "No Man's Sky",
-   "price": 59.99
-  },
-  {
-   "id": 292000,
-   "name": "No More Room in Hell 2",
-   "price": 29.99
-  },
-  {
-   "id": 350080,
-   "name": "Wolfenstein: The Old Blood",
-   "price": 19.99
-  },
-  {
-   "id": 364360,
-   "name": "Total War: WARHAMMER",
-   "price": 59.99
-  },
-  {
-   "id": 368260,
-   "name": "Marvel's Midnight Suns",
-   "price": 59.99
-  },
-  {
-   "id": 379720,
-   "name": "DOOM",
-   "price": 19.99
-  }
- ],
- "2026-10-23": [
-  {
-   "id": 393380,
-   "name": "Squad",
-   "price": 39.99
-  },
-  {
-   "id": 427410,
-   "name": "Abiotic Factor",
-   "price": 34.99
-  },
-  {
-   "id": 480490,
-   "name": "Prey",
-   "price": 29.99
-  },
-  {
-   "id": 552520,
-   "name": "Far Cry 5",
-   "price": 59.99
-  },
-  {
-   "id": 582160,
-   "name": "Assassin's Creed Origins",
-   "price": 59.99
-  },
-  {
-   "id": 594570,
-   "name": "Total War: WARHAMMER II",
-   "price": 59.99
-  }
- ],
- "2026-10-24": [
-  {
-   "id": 602960,
-   "name": "Barotrauma",
-   "price": 34.99
-  },
-  {
-   "id": 648800,
-   "name": "Raft",
-   "price": 19.99
-  },
-  {
-   "id": 686810,
-   "name": "Hell Let Loose",
-   "price": 49.99
-  },
-  {
-   "id": 699130,
-   "name": "World War Z",
-   "price": 29.99
-  },
-  {
-   "id": 728880,
-   "name": "Overcooked! 2",
-   "price": 24.99
-  },
-  {
-   "id": 779340,
-   "name": "Total War: THREE KINGDOMS",
-   "price": 39.99
-  }
- ],
- "2026-10-25": [
-  {
-   "id": 209000,
-   "name": "Batman: Arkham Origins",
-   "price": 19.99
-  },
-  {
-   "id": 307780,
-   "name": "Mortal Kombat X",
-   "price": 19.99
-  },
-  {
-   "id": 313120,
-   "name": "Stranded Deep",
-   "price": 19.99
-  },
-  {
-   "id": 315210,
-   "name": "Suicide Squad: Kill the Justice League",
-   "price": 69.99
-  },
-  {
-   "id": 418030,
-   "name": "Subsistence",
-   "price": 13.99
-  },
-  {
-   "id": 627270,
-   "name": "Injustice 2",
-   "price": 49.99
-  }
- ],
- "2026-10-26": [
-  {
-   "id": 924970,
-   "name": "Back 4 Blood",
-   "price": 59.99
-  },
-  {
-   "id": 1084600,
-   "name": "My Time at Sandrock",
-   "price": 39.99
-  },
-  {
-   "id": 1496790,
-   "name": "Gotham Knights",
-   "price": 59.99
-  },
-  {
-   "id": 2124120,
-   "name": "SULFUR",
-   "price": 24.99
-  },
-  {
-   "id": 8870,
-   "name": "BioShock Infinite",
-   "price": 29.99
-  },
-  {
-   "id": 214490,
-   "name": "Alien: Isolation",
-   "price": 39.99
-  }
- ],
- "2026-10-27": [
-  {
-   "id": 227300,
-   "name": "Euro Truck Simulator 2",
-   "price": 19.99
-  },
-  {
-   "id": 244210,
-   "name": "Assetto Corsa",
-   "price": 19.99
-  },
-  {
-   "id": 246620,
-   "name": "Plague Inc: Evolved",
-   "price": 14.99
-  },
-  {
-   "id": 262060,
-   "name": "Darkest Dungeon",
-   "price": 24.99
-  },
-  {
-   "id": 269210,
-   "name": "Hero Siege",
-   "price": 7.99
-  },
-  {
-   "id": 289070,
-   "name": "Sid Meier’s Civilization VI",
-   "price": 59.99
-  }
- ],
- "2026-10-28": [
-  {
-   "id": 431240,
-   "name": "Golf With Your Friends",
-   "price": 14.99
-  },
-  {
-   "id": 703080,
-   "name": "Planet Zoo",
-   "price": 44.99
-  },
-  {
-   "id": 753640,
-   "name": "Outer Wilds",
-   "price": 24.99
-  },
-  {
-   "id": 782330,
-   "name": "DOOM Eternal",
-   "price": 29.99
-  },
-  {
-   "id": 813780,
-   "name": "Age of Empires II: Definitive Edition",
-   "price": 34.99
-  },
-  {
-   "id": 892970,
-   "name": "Valheim",
-   "price": 29.99
-  }
- ],
  "2026-10-29": [
   {
    "id": 920210,
@@ -1885,6 +1661,230 @@
    "id": 1486920,
    "name": "Tempest Rising",
    "price": 39.99
+  }
+ ],
+ "2026-12-20": [
+  {
+   "id": 7670,
+   "name": "BioShock (2007)",
+   "price": 19.99
+  },
+  {
+   "id": 8850,
+   "name": "BioShock 2",
+   "price": 19.99
+  },
+  {
+   "id": 617290,
+   "name": "Remnant: From the Ashes",
+   "price": 39.99
+  },
+  {
+   "id": 678950,
+   "name": "DRAGON BALL FighterZ",
+   "price": 59.99
+  },
+  {
+   "id": 787480,
+   "name": "Phoenix Wright: Ace Attorney Trilogy",
+   "price": 29.99
+  },
+  {
+   "id": 996580,
+   "name": "Spyro Reignited Trilogy",
+   "price": 39.99
+  }
+ ],
+ "2026-12-21": [
+  {
+   "id": 1435790,
+   "name": "Escape Simulator",
+   "price": 19.99
+  },
+  {
+   "id": 1888160,
+   "name": "ARMORED CORE VI FIRES OF RUBICON",
+   "price": 59.99
+  },
+  {
+   "id": 2272360,
+   "name": "Warhammer 40,000: Dawn of War IV",
+   "price": 59.99
+  },
+  {
+   "id": 3058630,
+   "name": "Assetto Corsa EVO",
+   "price": 39.99
+  },
+  {
+   "id": 4150720,
+   "name": "Drunken Goddess Reflux",
+   "price": 4.99
+  },
+  {
+   "id": 8870,
+   "name": "BioShock Infinite",
+   "price": 29.99
+  }
+ ],
+ "2026-12-22": [
+  {
+   "id": 209000,
+   "name": "Batman: Arkham Origins",
+   "price": 19.99
+  },
+  {
+   "id": 214490,
+   "name": "Alien: Isolation",
+   "price": 39.99
+  },
+  {
+   "id": 227300,
+   "name": "Euro Truck Simulator 2",
+   "price": 19.99
+  },
+  {
+   "id": 244210,
+   "name": "Assetto Corsa",
+   "price": 19.99
+  },
+  {
+   "id": 246620,
+   "name": "Plague Inc: Evolved",
+   "price": 14.99
+  },
+  {
+   "id": 262060,
+   "name": "Darkest Dungeon",
+   "price": 24.99
+  }
+ ],
+ "2026-12-23": [
+  {
+   "id": 269210,
+   "name": "Hero Siege",
+   "price": 7.99
+  },
+  {
+   "id": 275850,
+   "name": "No Man's Sky",
+   "price": 59.99
+  },
+  {
+   "id": 289070,
+   "name": "Sid Meier’s Civilization VI",
+   "price": 59.99
+  },
+  {
+   "id": 292000,
+   "name": "No More Room in Hell 2",
+   "price": 29.99
+  },
+  {
+   "id": 307780,
+   "name": "Mortal Kombat X",
+   "price": 19.99
+  },
+  {
+   "id": 313120,
+   "name": "Stranded Deep",
+   "price": 19.99
+  }
+ ],
+ "2026-12-24": [
+  {
+   "id": 315210,
+   "name": "Suicide Squad: Kill the Justice League",
+   "price": 69.99
+  },
+  {
+   "id": 350080,
+   "name": "Wolfenstein: The Old Blood",
+   "price": 19.99
+  },
+  {
+   "id": 364360,
+   "name": "Total War: WARHAMMER",
+   "price": 59.99
+  },
+  {
+   "id": 368260,
+   "name": "Marvel's Midnight Suns",
+   "price": 59.99
+  },
+  {
+   "id": 379720,
+   "name": "DOOM",
+   "price": 19.99
+  },
+  {
+   "id": 393380,
+   "name": "Squad",
+   "price": 49.99
+  }
+ ],
+ "2026-12-25": [
+  {
+   "id": 418030,
+   "name": "Subsistence",
+   "price": 13.99
+  },
+  {
+   "id": 427410,
+   "name": "Abiotic Factor",
+   "price": 34.99
+  },
+  {
+   "id": 431240,
+   "name": "Golf With Your Friends",
+   "price": 49.99
+  },
+  {
+   "id": 480490,
+   "name": "Prey",
+   "price": 29.99
+  },
+  {
+   "id": 552520,
+   "name": "Far Cry 5",
+   "price": 59.99
+  },
+  {
+   "id": 582160,
+   "name": "Assassin's Creed Origins",
+   "price": 59.99
+  }
+ ],
+ "2026-12-26": [
+  {
+   "id": 594570,
+   "name": "Total War: WARHAMMER II",
+   "price": 59.99
+  },
+  {
+   "id": 602960,
+   "name": "Barotrauma",
+   "price": 34.99
+  },
+  {
+   "id": 627270,
+   "name": "Injustice 2",
+   "price": 49.99
+  },
+  {
+   "id": 648800,
+   "name": "Raft",
+   "price": 19.99
+  },
+  {
+   "id": 686810,
+   "name": "Hell Let Loose",
+   "price": 69.99
+  },
+  {
+   "id": 699130,
+   "name": "World War Z",
+   "price": 29.99
   }
  ]
 }
